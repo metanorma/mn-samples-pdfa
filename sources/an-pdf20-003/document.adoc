@@ -349,7 +349,7 @@ process requires the association of metadata to any structure element the same
 approach as specified for document level structure types should be used.
 
 Structure element dictionaries are defined in Table 355. This table may be
-understood as to have an additional row as indicated in <<table-5>>.
+understood as to have an additional row as indicated in <<table-t>>.
 
 [[table-t]]
 .Metadata for structure elements
