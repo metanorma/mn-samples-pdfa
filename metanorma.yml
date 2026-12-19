@@ -15,5 +15,5 @@ metanorma:
       - sources/tn-0010/document.adoc
 
   collection:
-    name: PDFa Documents
+    name: PDF Association Documents
     organization: PDF Association
