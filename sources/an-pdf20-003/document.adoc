@@ -94,15 +94,15 @@ previously stored in the Info dictionary.
 
 === Image XObjects
 
-The JPXDecode filter (ISO 32000-2, 7.4.9) recommends the use of Image metadata
+The JPXDecode filter (<<ISO_32000-2,clause=7.4.9>>) recommends the use of Image metadata
 for ensuring interoperability of relevant JPX format information such as
 layering, composition instructions, simple animation.
 
 === Document Parts and Document Parts Metadata
 
 The XMP metadata stream referenced by the *Metadata* key in the Document Part
-dictionary should not be confused with Document Part Metadata (ISO 32000-2,
-14.12.4.2), referenced from the same Document Part dictionary via a *DPM* key.
+dictionary should not be confused with Document Part Metadata
+(<<ISO_32000-2,clause=14.12.4.2>>), referenced from the same Document Part dictionary via a *DPM* key.
 
 The main purpose of the DPart tree structure is to specify metadata for pages or
 page ranges using DPM entries. Usually all DPM entries in a PDF file will use
@@ -118,7 +118,7 @@ not cover all pages in a PDF file.
 
 As noted in Table 1, an optional "Metadata" entry is defined for several
 dictionaries apart from the document catalog dictionary. Indeed, the
-specification actually goes much further; ISO 32000-2, 14.3.2 "Metadata streams"
+specification actually goes much further; <<ISO_32000-2,clause=14.3.2>> "Metadata streams"
 states that:
 
 [quote]
@@ -133,7 +133,7 @@ anywhere in PDF files.
 In order for metadata to be useful a common understanding between creator and
 processor regarding the metadata's location is required. However, since some
 objects in PDF distribute related information over several interlinked entries
-the appropriate location is not always clear. ISO 32000-2, 14.3.2 provides some
+the appropriate location is not always clear. <<ISO_32000-2,clause=14.3.2>> provides some
 guidance for these cases:
 
 [quote]
@@ -188,15 +188,15 @@ may be understood as having an additional row as indicated in <<table-2>>.
 | *Metadata*
 | stream
 | (Optional; shall be an indirect reference) A metadata stream that
-shall contain metadata for the font program (see 14.3.2, "Metadata
-streams").
+shall contain metadata for the font program (see
+<<ISO_32000-2,clause=14.3.2>>, "Metadata streams").
 
 |===
 
 === Tiling patterns (Type 1 pattern dictionaries)
 
 For tiling patterns PDF 2.0 is pretty clear in the (non-normative) Note 1 in
-14.3.2 "Metadata streams":
+<<ISO_32000-2,clause=14.3.2>> "Metadata streams":
 
 [quote]
 ____
@@ -216,15 +216,15 @@ indicated in <<table-3>>.
 | *Metadata*
 | stream
 | (Optional; shall be an indirect reference) A metadata stream that
-shall contain metadata for the tiling pattern (see 14.3.2, "Metadata
-streams").
+shall contain metadata for the tiling pattern (see
+<<ISO_32000-2,clause=14.3.2>>, "Metadata streams").
 
 |===
 
 === Shading patterns (Type 2 pattern dictionaries)
 
 For shading patterns PDF 2.0 is pretty clear in the (non-normative) Note 1 in
-ISO 32000-2, 14.3.2 "Metadata streams":
+<<ISO_32000-2,clause=14.3.2>> "Metadata streams":
 
 [quote]
 ____
@@ -252,7 +252,7 @@ streams").
 
 === Marked content
 
-PDF 2.0 specifies in ISO 32000-2, 14.3.2. "Metadata streams" as follows:
+PDF 2.0 specifies in <<ISO_32000-2,clause=14.3.2>>. "Metadata streams" as follows:
 
 [quote]
 ____
@@ -261,10 +261,11 @@ content stream, by including a metadata stream in the property list dictionary
 for this marked content. Because a stream dictionary is always an indirect
 object, a property list containing a metadata stream cannot be encoded
 inline in the content stream, but needs to be encoded as a named resource
-(see 14.6.2, "Property lists").
+(see
+<<ISO_32000-2,clause=14.6.2>>, "Property lists").
 ____
 
-According to the Note in ISO 32000-2, 14.6.2, property lists in marked content
+According to the Note in <<ISO_32000-2,clause=14.6.2>>, property lists in marked content
 are...
 
 [quote]
@@ -275,8 +276,8 @@ ____
 
 Applying PDF 2.0's general requirement for object level metadata; that it "shall
 be attached as closely as possible to the object that actually stores the data
-resource" (as cited above from 14.3.2), the Note should be understood as meaning
-that:
+resource" (as cited above from <<ISO_32000-2,clause=14.3.2>>), the Note should be
+understood as meaning that:
 
 
 * Metadata for optional content (layers) should be located in the respective
@@ -293,8 +294,8 @@ specification dictionary (ISO 32000-2, Table 43) or - for embedded file streams
 Remaining use cases for object level metadata in the context of marked content
 are association with content sequences that are either not tagged at all or
 include portions of content that are not included in the tagging structure. For
-this use case the content must be marked as described in ISO 32000-2, 14.6
-"Marked content" using DP or BDC operators:
+this use case the content must be marked as described in
+<<ISO_32000-2,clause=14.6>> "Marked content" using DP or BDC operators:
 
 [source]
 ----
@@ -327,12 +328,13 @@ endobj
 [[structure-elements]]
 === Structure elements
 
-In ISO 32000-2, 14.8.4.3 "Document level structure types" PDF 2.0 clearly
+In <<ISO_32000-2,clause=14.8.4.3>> "Document level structure types" PDF 2.0 clearly
 highlights the use of metadata for certain structure element types:
 
 [quote]
 ____
-An XMP metadata stream (see 14.3.2, "Metadata streams") in a Document or
+An XMP metadata stream (see <<ISO_32000-2,clause=14.3.2>>, "Metadata
+streams") in a Document or
 DocumentFragment structure element may be used to include document metadata for
 a logical document nested inside a tagged PDF.
 ____
@@ -420,7 +422,8 @@ specifications. In this case each asset metadata shall be referenced by the
 === 3D artwork
 
 3D artwork can be embedded into a PDF document as an Annotation of type 3D. In
-this case the actual data stream of the 3D model (see 13.6.3 "3D Streams") is
+this case the actual data stream of the 3D model
+(see <<ISO_32000-2,clause=13.6.3>> "3D Streams") is
 located under the key 3DD in the annotation dictionary (see ISO 320000-2, Table
 309). The associated metadata for this 3D artwork must be referenced by the
 *Metadata* entry in the corresponding 3D stream dictionary (ISO 32000-2, Table
