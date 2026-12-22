@@ -57,7 +57,7 @@ https://www.iso.org/standard/63534.html
 High Dynamic Range
 
 [.source]
-<<https://en.wikipedia.org/wiki/High_dynamic_range>>
+https://en.wikipedia.org/wiki/High_dynamic_range[]
 
 === ICC.1
 
@@ -97,7 +97,7 @@ up to and including PDF/X-6.
 Standard Dynamic Range
 
 [.source]
-<<https://en.wikipedia.org/wiki/Standard-dynamic-range_video>>
+https://en.wikipedia.org/wiki/Standard-dynamic-range_video[]
 
 
 == FAQ
