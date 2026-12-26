@@ -57,7 +57,7 @@ https://www.iso.org/standard/63534.html
 High Dynamic Range
 
 [.source]
-https://en.wikipedia.org/wiki/High_dynamic_range[]
+<<Wikipedia_HDR>>
 
 === ICC.1
 
@@ -97,7 +97,7 @@ up to and including PDF/X-6.
 Standard Dynamic Range
 
 [.source]
-https://en.wikipedia.org/wiki/Standard-dynamic-range_video[]
+<<Wikipedia_SDR>>
 
 
 == FAQ
@@ -202,6 +202,16 @@ long-term preservation and graphic arts applications.
 
 [bibliography]
 == Bibliography
+
+* [[[Wikipedia_HDR,1]]],
+span:organization[Wikipedia]
+span:title[High dynamic range]
+span:uri[https://en.wikipedia.org/wiki/High_dynamic_range]
+
+* [[[Wikipedia_SDR,1]]],
+span:organization[Wikipedia]
+span:title[Standard-dynamic-range video]
+span:uri[https://en.wikipedia.org/wiki/Standard-dynamic-range_video]
 
 * [[[pdf-archival,1]]],
 span:organization[PDF Association]
